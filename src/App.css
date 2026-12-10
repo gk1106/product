@@ -1,0 +1,38 @@
+
+.main-nav {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f7f4;
+    border-bottom: 1px solid #e8e6e0;
+}
+
+.nav-brand {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: #24231f;
+    text-decoration: none;
+}
+
+.nav-brand span {
+    color: #a27b55;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #77756f;
+    transition: color 0.2s;
+}
+
+.nav-menu a:hover {
+    color: #a27b55;
+}
